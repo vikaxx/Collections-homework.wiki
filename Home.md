@@ -6,7 +6,7 @@ ArrayList - коллекция, реализация динамического 
 
 Общий вид объявления ArrayList.
 
-`List<Type> name = new ArrayList<>();`
+        List<Type> name = new ArrayList<>();
 
 ArrayList имеет много функций, значительно упрощающих работу. Среди них функции, позволяющие добавить, заменить или удалить один или несколько элементов по их свойствам или индексу. Также можно очистить ArrayList, отсортировать его, сравнить с другим ArrayList, узнать количество элементов и является ли он пустым, получить элемент по индексу.
 
@@ -20,10 +20,10 @@ ArrayList имеет много функций, значительно упро�
         
         books.add(2,"Sleeping Beauty"); // добавление строки по индексу 2
 
-        List<String> magazines = new ArrayList<>();``
+        List<String> magazines = new ArrayList<>();
         storage.addAll(magazines); // добавление другого списка в конец списка
         
-        List<String> newspapers = new ArrayList<>();``
+        List<String> newspapers = new ArrayList<>();
         storage.addAll(5,newspapers); // добавление другого списка по индексу 5
 
 
@@ -42,7 +42,7 @@ ArrayList имеет много функций, значительно упро�
 
 Можно получить элемент списка по его индексу.
 
-`books.get(5);`
+        books.get(5);
 
 ### Размер списка
 
