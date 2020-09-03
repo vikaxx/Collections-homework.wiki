@@ -5,9 +5,8 @@ ArrayList - коллекция, реализация динамического 
 Как и обычный массив, ArrayList содержит элементы только одного типа, который был указан при объявлении. Отличие от обычных массивов - способность изменять свою длину.
 
 Общий вид объявления ArrayList.
-`
-List<Type> name = new ArrayList<>();
-`
+
+`List<Type> name = new ArrayList<>();`
 
 ArrayList имеет много функций, значительно упрощающих работу. Среди них функции, позволяющие добавить, заменить или удалить один или несколько элементов по их свойствам или индексу. Также можно очистить ArrayList, отсортировать его, сравнить с другим ArrayList, узнать количество элементов и является ли он пустым, получить элемент по индексу.
 
@@ -16,45 +15,39 @@ ArrayList имеет много функций, значительно упро�
 
 Добавлять элементы можно в конец списка либо по индексу.
 
-`
         List<String> books = new ArrayList<>();
         books.add("Harry potter"); // добавление строки в конец списка
         
         books.add(2,"Sleeping Beauty"); // добавление строки по индексу 2
 
-        List<String> magazines = new ArrayList<>();
+        List<String> magazines = new ArrayList<>();``
         storage.addAll(magazines); // добавление другого списка в конец списка
         
-        List<String> newspapers = new ArrayList<>();
+        List<String> newspapers = new ArrayList<>();``
         storage.addAll(5,newspapers); // добавление другого списка по индексу 5
-`
+
 
 ### remove
 
 Удалять элементы можно по значению либо по индексу.
 
-`
         books.remove("Harry Potter"); // удаление элемента по значению
 
         books.remove(5); // удаление элемента по индексу
 
         List<String> storage = new ArrayList<>();
         books.removeAll(storage); // удаление всех элементов из списка, которые есть в другом списке
-`
 
 ### get
 
 Можно получить элемент списка по его индексу.
 
-`
-books.get(5);
-`
+`books.get(5);`
 
 ### Размер списка
 
 Можно узнать длину ArrayList, а так же явно преобразовать его к массиву.
 
-`
         books.clear(); // очищает список
         
         books.isEmpty(); // узнать, является ли список пустым
@@ -65,26 +58,22 @@ books.get(5);
         
         String[] strings = new String[books.size()];
         books.toArray(strings); // привести список к массиву заданного типа
-`
 
 ### Работа с элементом ArrayList
 
 В ArrayList можно работать с отдельными элементами.
 
-`
         books.set(4, "Winnie-the-Pooh"); // меняет элемент списка по заданному индексу
 
         books.indexOf("Harry Potter"); // возвращает индекс элемента
         books.lastIndexOf("Harry Potter"); // возвращает индекс последнего вхождения элемента
 
         books.contains("Harry Potter"); // проверяет, есть ли элемент в списке
-`
 
 ### Работа со всеми элементами списка
 
 ArrayList можно сортировать и сравнивать.
 
-`
         Comparator<String> comparator ...
         books.sort(comparator); // Сортирует список
 
@@ -96,4 +85,3 @@ ArrayList можно сортировать и сравнивать.
         books.retainAll(books1); // удаляет элементы, не принадлежащие переданному списку
 
         books.subList(1,10); // выделяет подсписок
-`
